@@ -1,0 +1,45 @@
+*{
+    box-sizing: border-box;
+    padding: θ;
+    margin: e;
+}
+body {
+    background-color:#f8f8f8;
+}
+#container {
+    background-color:■#f8f8f8;
+    position: relative;
+    width: 80px;
+    height: 40px;
+    box-shadow:inset 4px 4px 6px #cecece,
+                inset -4px -4px 6px;
+    margin: 0px auto;
+    margin-top: 350px;
+    border-radius: 25px;
+    
+    cursor: pointer;
+}
+
+.toggle {
+    position: absolute;
+    top: θ;
+    left:θ;
+    width: 40px;
+    height: 40px;
+    transform: scale(-7);
+    background-color: linear-gradient(145deg, #D8D8D8, #FFFFFF);
+    border-radius: 25px;
+    box-shadow: 3px 3px 8px #cecece,
+                -3px -3px 8px #FFFFFF;
+
+
+}
+
+
+#container.active .toggle {
+    left: 40px;
+}
+
+body.active {
+    background-color: rgb(23, 23, 23);
+}
